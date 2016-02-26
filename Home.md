@@ -1,3 +1,3 @@
 ## Welcome to the Factoid wiki!
 
-Find out more information about project milestones, issues, and overall goals.
+Find out more information about the project and how to use it.
